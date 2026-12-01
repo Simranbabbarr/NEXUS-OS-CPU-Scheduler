@@ -109,6 +109,10 @@ Simran Babbar
 
 Mishti jain
 
+Pushti Verma
+
+Aditi Arora
+
 B.Tech – Computer Science and Engineering (Artificial Intelligence and Machine Learning)
 
 ## License
